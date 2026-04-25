@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.mypy_cache/
+transactions.log
+transactions.*.log
+*.secret
+.env
+keys/
